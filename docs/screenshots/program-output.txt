@@ -1,0 +1,26 @@
+Toyota car engine started.
+Brand: Toyota
+Year: 2022
+Doors: 4
+Fuel type: Petrol
+Toyota car engine stopped.
+Driver: Alex
+License number: DL1001
+------------------------------
+Honda motorcycle engine started.
+Brand: Honda
+Year: 2021
+Has sidecar: false
+Honda motorcycle engine stopped.
+Driver: Sam
+License number: DL1002
+------------------------------
+MAN truck engine started.
+Brand: MAN
+Year: 2020
+Capacity: 12.5 tonnes
+Number of axles: 3
+MAN truck engine stopped.
+Driver: Alex
+License number: DL1001
+------------------------------
