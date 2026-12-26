@@ -133,5 +133,3 @@ assignment2-vehicle-system/
 - `feature/driver` — driver associations.
 - `feature/main` — main program, array processing and tests.
 - `feature/docs` — documentation, UML and output capture.
-
-The local repository includes the feature branches and their merge commits. Review the code and the README before submitting it to GitHub.
